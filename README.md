@@ -1,10 +1,12 @@
 # Hi 👋, I'm Theekshana Karavita
 
-### 💻 Software Developer | Full Stack Developer | Software Engineering Student
+<h3 align="left">💻 Software Developer | Full Stack Developer | Software Engineering Student</h3>
 
 <img align="right" alt="Coding" width="400" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif">
 
-I'm a passionate software developer who enjoys building modern, scalable, and user-friendly applications. I love solving real-world problems through technology and continuously learning new programming languages, frameworks, and tools.
+<p align="left">
+I'm a passionate Software Engineering student and Full Stack Developer who enjoys building modern, scalable, and user-friendly applications. I love solving real-world problems through technology and continuously learning new programming languages, frameworks, and development tools.
+</p>
 
 ---
 
@@ -12,31 +14,18 @@ I'm a passionate software developer who enjoys building modern, scalable, and us
 
 - 🎓 Software Engineering Student
 - 💻 Passionate about Software Development
-- 🌱 Currently Learning Laravel, Spring Boot & React
-- 🔭 Working on Java & PHP Projects
-- 📚 Always Learning New Technologies
-- ⚡ Fun Fact: I enjoy turning ideas into software.
+- 🌱 Currently learning **Laravel, Spring Boot, React & Java**
+- 🔭 Working on **Java, PHP & MySQL Projects**
+- 📚 Always learning new technologies
+- 🤝 Open to collaborate on interesting projects
+- ⚡ Fun Fact: I love turning ideas into software.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Languages & Tools
 
-### 👨‍💻 Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=java,php,js,html,css,mysql" />
-</p>
-
-### ⚙️ Frameworks & Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=laravel,bootstrap,git,github,vscode,idea,figma" />
-</p>
-
-### 🗄️ Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=java,php,html,css,javascript,react,laravel,bootstrap,mysql,git,github,vscode,idea,figma" />
 </p>
 
 ---
@@ -44,18 +33,13 @@ I'm a passionate software developer who enjoys building modern, scalable, and us
 ## 📂 Featured Projects
 
 ### 🩸 Blood Bank Management System
-- PHP
-- MySQL
-- HTML
-- CSS
-- JavaScript
+A web-based Blood Bank Management System developed using **PHP, MySQL, HTML, CSS, and JavaScript** for managing donors, blood requests, and blood availability.
 
 ### 🏨 Hostel Management System
-- Java Swing
-- MySQL
+Desktop application developed using **Java Swing** and **MySQL** with student, room, attendance, staff, visitor, and complaint management.
 
 ### 🎓 Computer Training Center Management System
-- Microsoft Access
+A complete management system built using **Microsoft Access** for managing students, courses, registrations, and payments.
 
 ---
 
@@ -63,9 +47,9 @@ I'm a passionate software developer who enjoys building modern, scalable, and us
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
@@ -74,21 +58,40 @@ I'm a passionate software developer who enjoys building modern, scalable, and us
 ## 🔥 GitHub Streak
 
 <p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight"/>
-
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
 
-## 🌐 Connect with Me
+## 🏆 GitHub Trophies
 
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&margin-w=15"/>
+</p>
 
-<a href="[https://linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/theekshana-dewmini-4b92573a8?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)">
+---
+
+## 📈 Activity Graph
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night"/>
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+
+<a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
+<img src="https://skillicons.dev/icons?i=github" />
+</a>
+
+<a href="https://www.linkedin.com/in/theekshana-dewmini-4b92573a8" target="_blank">
 <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
 
-<a href="dewminitheekshana02@gmail.com">
+<a href="mailto:dewminitheekshana02@gmail.com">
 <img src="https://skillicons.dev/icons?i=gmail" />
 </a>
 
@@ -96,12 +99,18 @@ I'm a passionate software developer who enjoys building modern, scalable, and us
 
 ---
 
-## 💡 Quote
+## 💻 Visitor Count
 
-> "Code. Learn. Build. Repeat."
+<p align="left">
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" />
+</p>
 
 ---
 
-<p align="center">
-⭐ Thanks for visiting my profile! ⭐
-</p>
+## 💡 Quote
+
+> **"Code. Learn. Build. Repeat."**
+
+---
+
+<h3 align="center">⭐ Thanks for visiting my profile! ⭐</h3>
