@@ -66,7 +66,7 @@ A complete management system built using **Microsoft Access** for managing stude
 ## 🏆 GitHub Trophies
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&margin-w=15"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Theekshana1107&theme=tokyonight&no-frame=true&margin-w=15"/>
 </p>
 
 ---
@@ -74,7 +74,7 @@ A complete management system built using **Microsoft Access** for managing stude
 ## 📈 Activity Graph
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Theekshana1107&theme=tokyo-night"/>
 </p>
 
 ---
@@ -83,7 +83,7 @@ A complete management system built using **Microsoft Access** for managing stude
 
 <p align="left">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
+<a href="https://github.com/Theekshana1107" target="_blank">
 <img src="https://skillicons.dev/icons?i=github" />
 </a>
 
@@ -102,7 +102,7 @@ A complete management system built using **Microsoft Access** for managing stude
 ## 💻 Visitor Count
 
 <p align="left">
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" />
+<img src="https://komarev.com/ghpvc/?username=Theekshana1107&label=Profile%20Views&color=0e75b6&style=flat" />
 </p>
 
 ---
